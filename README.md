@@ -173,11 +173,15 @@ Top predictors include:
 ## 📂 Project Structure
 
 ```
-├── data/
-├── notebooks/
-├── models/
-├── reports/
-├── charts/
+├── 01_data_wrangling - Predicting 30-Day Hospital Readmission for Diabetic Patients.ipynb
+├── 02_Exploratory Data Analysis (EDA) - Predicting 30-Day Hospital Readmission for Diabetic Patients.ipynb
+├── 03_Pre-processing & Training Data Development - Predicting 30-Day Hospital Readmission for Diabetic Patients.ipynb
+├── 04_Modelling.ipynb
+├── data/clean/hospital_readmission_clean_v1.csv
+├── Final Report - Hospital Readmission.pdf
+├── Hospital_Readmission_Executive_Presentation.pdf
+├── Model_Metrics_FinalModel_XGBoost.txt
+├── report.html
 └── README.md
 ```
 
@@ -186,7 +190,7 @@ Top predictors include:
 ## 👤 Author
 
 **Ikechukwu Michael Jumbo**
-Data Scientist | Machine Learning | Healthcare Analytics
+Business & Data Analyst · [LinkedIn](https://www.linkedin.com/in/ikechukwu-michael-jumbo-mba-b7340974)
 
 🔗 GitHub: https://github.com/MIJUMBO/Hospital-Readmission-Prediction
 
